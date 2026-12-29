@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers"
+markers = [
+    "smoke: szybki zestaw najwazniejszych testow",
+    "regression: pelny zestaw testow regresji",
+    "error_guessing: testy oparte na zgadywaniu bledow",
+]
+xfail_strict = true
